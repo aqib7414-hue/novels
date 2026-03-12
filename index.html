@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novel Garden | Global Collections</title>
+    <meta name="description" content="Explore a world of stories with Novel Garden. Download your favorite global novels with a single click.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- GSAP & ScrollReveal -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="accent">Novel</span>Garden
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#featured">Featured</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#global">Global</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-search"><i class="fas fa-search"></i></button>
+                <button class="btn btn-primary">Sign In</button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="fade-up">Discover Worlds <br><span class="italic">Beyond Imagination</span></h1>
+                    <p class="fade-up">Journey through thousands of global novels. From historical epics to futuristic sci-fi, find your next great read here.</p>
+                    <div class="hero-btns fade-up">
+                        <a href="#featured" class="btn btn-gradient">Browse Collection</a>
+                        <a href="#" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                <div class="hero-visual fade-in">
+                    <div class="floating-book">
+                        <div class="book-cover">
+                            <img src="https://images.unsplash.com/photo-1543004218-ee141d0ef114?auto=format&fit=crop&q=80&w=600" alt="Special Novel">
+                        </div>
+                    </div>
+                    <div class="bg-shape shape-1"></div>
+                    <div class="bg-shape shape-2"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Section -->
+        <section id="featured" class="featured">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="reveal">Featured Masterpieces</h2>
+                    <p class="reveal">Handpicked stories that captivate the mind.</p>
+                </div>
+                
+                <div class="novel-grid">
+                    <!-- Novel Card 1 -->
+                    <div class="novel-card reveal">
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&q=80&w=400" alt="Novel Cover">
+                            <div class="badge">Trending</div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Shadow of the Oasis</h3>
+                            <p>An epic journey through the shifting sands of time.</p>
+                            <div class="card-footer">
+                                <span class="category">Fantasy</span>
+                                <a href="#" class="download-link" data-novel="Shadow of the Oasis">
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Novel Card 2 -->
+                    <div class="novel-card reveal">
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&q=80&w=400" alt="Novel Cover">
+                            <div class="badge">New Release</div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Midnight Paradox</h3>
+                            <p>A thriller where every second counts and truth is fluid.</p>
+                            <div class="card-footer">
+                                <span class="category">Thriller</span>
+                                <a href="#" class="download-link" data-novel="Midnight Paradox">
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Novel Card 3 -->
+                    <div class="novel-card reveal">
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1474932430478-3a7fb0142a30?auto=format&fit=crop&q=80&w=400" alt="Novel Cover">
+                        </div>
+                        <div class="card-info">
+                            <h3>The Echoes Within</h3>
+                            <p>Explore the depths of human emotion in this award-winning drama.</p>
+                            <div class="card-footer">
+                                <span class="category">Drama</span>
+                                <a href="#" class="download-link" data-novel="The Echoes Within">
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Novel Card 4 -->
+                    <div class="novel-card reveal">
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&q=80&w=400" alt="Novel Cover">
+                        </div>
+                        <div class="card-info">
+                            <h3>Cipher of Stars</h3>
+                            <p>A galactic odyssey to decode the origins of the universe.</p>
+                            <div class="card-footer">
+                                <span class="category">Sci-Fi</span>
+                                <a href="#" class="download-link" data-novel="Cipher of Stars">
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section id="categories" class="categories">
+            <div class="containerGallary">
+                <div class="cat-pill">Fantasy</div>
+                <div class="cat-pill active">Romance</div>
+                <div class="cat-pill">Mystery</div>
+                <div class="cat-pill">History</div>
+                <div class="cat-pill">Biography</div>
+                <div class="cat-pill">Horror</div>
+                <div class="cat-pill">Poetry</div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="logo">NovelGarden</div>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-dribbble"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Novel Garden. All rights reserved.</p>
+                <ul class="footer-links">
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">Terms</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
